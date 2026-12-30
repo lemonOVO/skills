@@ -1,0 +1,23 @@
+{
+ "version": "10.0",
+ "settings": {
+  "base_v": 2,
+  "space_v": 1,
+  "size_v": 4,
+  "scale_v": 9,
+  "dark_v": 14,
+  "bold": 0,
+  "vec_intensity": 6,
+  "vec_scale": 140,
+  "vec_angle": 1,
+  "vec_baseline": 1,
+  "vec_spacing": 0
+ },
+ "fonts": [
+  {
+   "name": "MyHand-Regular-v2.ttf",
+   "display_name": "我的手写体 Regular",
+   "url": null
+  }
+ ]
+}

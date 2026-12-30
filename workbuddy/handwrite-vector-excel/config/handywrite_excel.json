@@ -1,0 +1,31 @@
+{
+ "settings": {
+  "vec_intensity": 6,
+  "vec_scale": 150,
+  "vec_angle": 1,
+  "vec_baseline": 1,
+  "vec_spacing": 0,
+  "vec_bold": 0,
+  "global_scale": 0.78,
+  "ink_height_ratio": 1.0,
+  "thin_factor": 0.0,
+  "base_thin": 0.0,
+  "thin_mix": 1.0,
+  "big_ink_lighten": 0.0,
+  "big_ink_alpha": 1.0,
+  "big_edge_cut": 0.0,
+  "big_edge_gain": 1.0,
+  "cell_jitter": 35.0
+ },
+ "fonts": [
+  "C9-Regular.ttf",
+  "C10-Regular.ttf",
+  "C11-Regular.ttf",
+  "C12-Regular.ttf",
+  "C13-Regular.ttf",
+  "C14-Regular.ttf",
+  "C15-Regular.ttf",
+  "C16-Regular.ttf"
+ ],
+ "settings_v": 4
+}
